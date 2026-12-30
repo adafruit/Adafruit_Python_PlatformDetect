@@ -54,6 +54,7 @@ NEW_MEMORY_SIZE = (
     "2GB",
     "4GB",
     "8GB",
+    "16GB",
 )
 
 NEW_MANUFACTURER = (
