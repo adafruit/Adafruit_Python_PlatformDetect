@@ -9,3 +9,6 @@
 
 .. automodule:: adafruit_platformdetect.chip
   :members:
+
+.. automodule:: adafruit_platformdetect.constants.boards
+   :members: get_raspberry_pi_board_ids

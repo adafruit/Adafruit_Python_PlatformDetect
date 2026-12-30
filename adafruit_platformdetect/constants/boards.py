@@ -741,3 +741,22 @@ _PARTICLE_IDS = (PARTICLE_TACHYON,)
 
 # Agnostic board
 OS_AGNOSTIC_BOARD = "OS_AGNOSTIC_BOARD"
+
+
+def get_raspberry_pi_board_ids(selector):
+    """Return the board IDs matched by a Raspberry Pi family selector.
+
+    The selector is the corresponding ``Detector.board.any_raspberry_pi_*``
+    property name for a family with a defined set of boards. The returned tuple
+    is independent of the hardware currently running PlatformDetect.
+    """
+    families = {
+        "any_raspberry_pi_40_pin": _RASPBERRY_PI_40_PIN_IDS,
+        "any_raspberry_pi_cm": _RASPBERRY_PI_CM_IDS,
+        "any_raspberry_pi_4_board": _RASPBERRY_PI_4_IDS,
+        "any_raspberry_pi_5_board": _RASPBERRY_PI_5_IDS,
+        "any_raspberry_pi_pico_id": _RASPBERRY_PI_PICO_IDS,
+    }
+    if selector not in families:
+        raise ValueError(f"Unknown Raspberry Pi board selector: {selector}")
+    return families[selector]
