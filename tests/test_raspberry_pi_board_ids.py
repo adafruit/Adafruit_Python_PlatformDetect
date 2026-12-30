@@ -13,7 +13,7 @@ from adafruit_platformdetect.constants import boards
 
 
 class RaspberryPiBoardIdsTests(unittest.TestCase):
-    def test_matches_detection_predicates(self):
+    def test_matches_board_predicates(self):
         selectors = (
             "any_raspberry_pi_40_pin",
             "any_raspberry_pi_cm",
